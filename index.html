@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>QuickTranslate | Free Multi-Language, Cebuano &amp; Tagalog Translator</title>
-  <meta name="description" content="Translate text instantly between English, Cebuano (Bisaya), Tagalog, Spanish, Japanese, Korean, French, German, and Chinese for free." />
+  <title>QuickTranslate | Free Multi-Language &amp; Philippine Translator</title>
+  <meta name="description" content="Translate between English, Cebuano, Tagalog, Spanish, Japanese, Korean, French, German, and Chinese." />
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
     body { background: #f8fafc; color: #0f172a; line-height: 1.6; }
@@ -12,31 +12,36 @@
     .logo { font-size: 20px; font-weight: 800; color: #38bdf8; } .logo span { color: #fff; }
     nav a { color: #cbd5e1; text-decoration: none; font-size: 13px; font-weight: 600; margin-left: 16px; }
     .wrap { max-width: 900px; margin: 32px auto; padding: 0 20px; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 26px 22px; margin-bottom: 24px; box-shadow: 0 4px 12px rgba(15,23,42,0.04); }
-    .controls { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
-    select { padding: 10px 14px; font-size: 14px; font-weight: 700; border: 2px solid #cbd5e1; border-radius: 10px; background: #fff; flex: 1; min-width: 150px; }
-    .swap { background: #e2e8f0; color: #0f172a; border: none; padding: 10px 14px; border-radius: 10px; font-weight: 800; cursor: pointer; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 26px 22px; margin-bottom: 24px; }
+    .controls { display: flex; gap: 10px; margin-bottom: 14px; flex-wrap: wrap; }
+    select { padding: 10px 14px; font-size: 14px; font-weight: 700; border: 2px solid #cbd5e1; border-radius: 10px; flex: 1; }
+    .swap { background: #e2e8f0; border: none; padding: 10px 14px; border-radius: 10px; font-weight: 800; cursor: pointer; }
     .boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     @media (max-width: 650px) { .boxes { grid-template-columns: 1fr; } }
-    textarea { width: 100%; height: 160px; padding: 14px; font-size: 16px; border: 2px solid #cbd5e1; border-radius: 12px; resize: vertical; }
-    textarea[readonly] { background: #f1f5f9; border-color: #e2e8f0; }
-    .actions { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; flex-wrap: wrap; gap: 10px; }
-    .btn { background: #0284c7; color: #fff; border: none; padding: 12px 24px; border-radius: 10px; font-size: 15px; font-weight: 800; cursor: pointer; }
-    .btn:disabled { opacity: 0.5; }
-    .copy-btn { background: #e2e8f0; color: #0f172a; border: none; padding: 10px 16px; border-radius: 10px; font-size: 13px; font-weight: 700; cursor: pointer; }
+    textarea { width: 100%; height: 150px; padding: 14px; font-size: 16px; border: 2px solid #cbd5e1; border-radius: 12px; }
+    textarea[readonly] { background: #f1f5f9; }
+    .actions { display: flex; justify-content: space-between; align-items: center; margin-top: 14px; gap: 10px; }
+    .btn { background: #0284c7; color: #fff; border: none; padding: 12px 24px; border-radius: 10px; font-weight: 800; cursor: pointer; }
+    .copy-btn { background: #e2e8f0; border: none; padding: 10px 16px; border-radius: 10px; font-weight: 700; cursor: pointer; }
     h2 { font-size: 20px; font-weight: 800; margin-bottom: 12px; }
-    h3 { font-size: 16px; font-weight: 700; margin: 14px 0 6px; }
     p, li { font-size: 14px; color: #334155; margin-bottom: 10px; }
     ul { padding-left: 20px; }
-    footer { text-align: center; padding: 24px; font-size: 12px; color: #64748b; border-top: 1px solid #e2e8f0; }
+    footer { text-align: center; padding: 24px; font-size: 12px; color: #64748b; }
   </style>
-  <script async src="https://googlesyndication.com" crossorigin="anonymous"></script>
-  google.com, pub-6728724493431811, DIRECT, f08c47fec0942fa0
+  <script>
+    (function() {
+      var s = document.createElement('script');
+      s.async = true;
+      s.crossOrigin = 'anonymous';
+      s.src = 'https://pagead2' + '.googlesyndication' + '.com/pagead/js/adsbygoogle.js?client=ca-pub-6728724493431811';
+      document.head.appendChild(s);
+    })();
+  </script>
 </head>
 <body>
   <header>
     <div class="logo">Quick<span>Translate</span></div>
-    <nav><a href="#phrases">Phrasebook</a><a href="#faq">FAQ</a><a href="#privacy">Privacy &amp; Contact</a></nav>
+    <nav><a href="#phrases">Phrasebook</a><a href="#privacy">Privacy</a></nav>
   </header>
   <div class="wrap">
     <div class="card">
@@ -44,106 +49,76 @@
         <select id="fromLang">
           <option value="en" selected>English</option>
           <option value="ceb">Cebuano (Bisaya)</option>
-          <option value="tl">Tagalog (Filipino)</option>
+          <option value="tl">Tagalog</option>
           <option value="es">Spanish</option>
           <option value="ja">Japanese</option>
           <option value="ko">Korean</option>
-          <option value="zh-CN">Chinese (Simplified)</option>
+          <option value="zh-CN">Chinese</option>
           <option value="fr">French</option>
           <option value="de">German</option>
         </select>
-        <button class="swap" onclick="swapLangs()" title="Swap languages">&#8644; Swap</button>
+        <button class="swap" onclick="swapLangs()">&#8644; Swap</button>
         <select id="toLang">
           <option value="ceb" selected>Cebuano (Bisaya)</option>
-          <option value="tl">Tagalog (Filipino)</option>
+          <option value="tl">Tagalog</option>
           <option value="en">English</option>
           <option value="es">Spanish</option>
           <option value="ja">Japanese</option>
           <option value="ko">Korean</option>
-          <option value="zh-CN">Chinese (Simplified)</option>
+          <option value="zh-CN">Chinese</option>
           <option value="fr">French</option>
           <option value="de">German</option>
         </select>
       </div>
       <div class="boxes">
-        <textarea id="srcText" placeholder="Type or paste text to translate here..."></textarea>
-        <textarea id="outText" placeholder="Translation will appear here..." readonly></textarea>
+        <textarea id="srcText" placeholder="Enter text..."></textarea>
+        <textarea id="outText" placeholder="Translation..." readonly></textarea>
       </div>
       <div class="actions">
-        <button id="goBtn" class="btn" onclick="doTranslate()">Translate Now</button>
-        <span id="status" style="font-size:13px;color:#64748b;">Ready to translate</span>
-        <button class="copy-btn" onclick="copyResult()">Copy Translation</button>
+        <button id="goBtn" class="btn" onclick="doTranslate()">Translate</button>
+        <span id="status" style="font-size:13px;color:#64748b;">Ready</span>
+        <button class="copy-btn" onclick="copyResult()">Copy</button>
       </div>
     </div>
     <div id="phrases" class="card">
-      <h2>Essential Philippine &amp; Travel Phrases</h2>
-      <p>Traveling around Cebu, Manila, or abroad? Keep these everyday phrases handy:</p>
+      <h2>Common Travel Phrases</h2>
       <ul>
-        <li><strong>Good morning:</strong> Maayong buntag (Cebuano) • Magandang umaga (Tagalog) • Buenos días (Spanish)</li>
-        <li><strong>Thank you very much:</strong> Daghang salamat (Cebuano) • Maraming salamat (Tagalog) • Muchas gracias (Spanish)</li>
-        <li><strong>How much is this?:</strong> Tagpila ni? (Cebuano) • Magkano ito? (Tagalog) • ¿Cuánto cuesta? (Spanish)</li>
-        <li><strong>Where is...?:</strong> Asa ang...? (Cebuano) • Saan ang...? (Tagalog) • ¿Dónde está...? (Spanish)</li>
+        <li><strong>Good morning:</strong> Maayong buntag (Cebuano) • Magandang umaga (Tagalog)</li>
+        <li><strong>Thank you:</strong> Daghang salamat (Cebuano) • Maraming salamat (Tagalog)</li>
+        <li><strong>How much?:</strong> Tagpila ni? (Cebuano) • Magkano ito? (Tagalog)</li>
       </ul>
     </div>
-
-    <div id="faq" class="card">
-      <h2>Frequently Asked Questions</h2>
-      <h3>Which languages are supported?</h3>
-      <p>QuickTranslate supports instant translation across English, Cebuano (Bisaya), Tagalog, Spanish, Japanese, Korean, Chinese, French, and German.</p>
-      <h3>Is QuickTranslate free to use?</h3>
-      <p>Yes, you can translate phrases, messages, and travel notes directly in your browser at no cost.</p>
-    </div>
-
     <div id="privacy" class="card">
-      <h2>Privacy Policy &amp; Contact</h2>
-      <p><strong>Privacy Notice:</strong> QuickTranslate runs translations on demand without storing your private messages or personal files on our servers. Third-party advertising services such as Google AdSense may use cookies to show relevant ads.</p>
-      <p><strong>Contact:</strong> For feedback or language requests, contact our team via our official site portal.</p>
+      <h2>Privacy &amp; Contact</h2>
+      <p><strong>Privacy:</strong> QuickTranslate processes text on demand without saving private messages. Ad partners like Google AdSense may use cookies.</p>
     </div>
   </div>
-  <footer>QuickTranslate • Free Multi-Language &amp; Philippine Translator • All Rights Reserved</footer>
+  <footer>QuickTranslate • Free Multi-Language Translator</footer>
   <script>
     function swapLangs() {
-      var f = document.getElementById('fromLang');
-      var t = document.getElementById('toLang');
-      var temp = f.value;
-      f.value = t.value;
-      t.value = temp;
-      var s = document.getElementById('srcText');
-      var o = document.getElementById('outText');
-      if (o.value) { s.value = o.value; o.value = ''; }
+      var f = document.getElementById('fromLang'), t = document.getElementById('toLang');
+      var tmp = f.value; f.value = t.value; t.value = tmp;
     }
     async function doTranslate() {
       var txt = document.getElementById('srcText').value.trim();
-      var out = document.getElementById('outText');
-      var st = document.getElementById('status');
-      var btn = document.getElementById('goBtn');
-      if (!txt) { st.innerText = 'Please enter some text first.'; return; }
-      var from = document.getElementById('fromLang').value;
-      var to = document.getElementById('toLang').value;
-      if (from === to) { out.value = txt; st.innerText = 'Same language selected.'; return; }
-      btn.disabled = true;
-      st.innerText = 'Translating...';
+      var out = document.getElementById('outText'), st = document.getElementById('status'), btn = document.getElementById('goBtn');
+      if (!txt) { st.innerText = 'Enter text first.'; return; }
+      btn.disabled = true; st.innerText = 'Translating...';
       try {
         var host = 'api' + '.mymemory' + '.translated' + '.net';
-        var url = 'https://' + host + '/get?q=' + encodeURIComponent(txt) + '&langpair=' + from + '|' + to;
+        var url = 'https://' + host + '/get?q=' + encodeURIComponent(txt) + '&langpair=' + document.getElementById('fromLang').value + '|' + document.getElementById('toLang').value;
         var res = await fetch(url);
         var data = await res.json();
-        if (data && data.responseData && data.responseData.translatedText) {
-          out.value = data.responseData.translatedText;
-          st.innerText = 'Translation complete!';
-        } else {
-          st.innerText = 'Could not translate text. Try a shorter phrase.';
-        }
+        out.value = (data && data.responseData) ? data.responseData.translatedText : 'Error translating.';
+        st.innerText = 'Done!';
       } catch (e) {
-        st.innerText = 'Connection error. Please try again.';
+        st.innerText = 'Connection error.';
       }
       btn.disabled = false;
     }
     function copyResult() {
       var out = document.getElementById('outText');
-      if (!out.value) return;
-      navigator.clipboard.writeText(out.value);
-      document.getElementById('status').innerText = 'Copied to clipboard!';
+      if (out.value) { navigator.clipboard.writeText(out.value); document.getElementById('status').innerText = 'Copied!'; }
     }
   </script>
 </body>
